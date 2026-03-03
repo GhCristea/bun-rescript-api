@@ -1,0 +1,17 @@
+{
+  "name": "my-api",
+  "namespace": false,
+  "sources": [
+    { "dir": "src", "subdirs": true }
+  ],
+  "package-specs": [
+    { "module": "esmodule", "in-source": true }
+  ],
+  "suffix": ".mjs",
+  "dependencies": [
+    "rescript-bun"
+  ],
+  "warnings": {
+    "error": "+101"
+  }
+}

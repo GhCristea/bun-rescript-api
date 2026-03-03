@@ -1,0 +1,19 @@
+{
+  "name": "my-api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rescript",
+    "dev": "rescript watch",
+    "serve": "bun ./src/Server.mjs",
+    "start": "bun ./src/Server.mjs",
+    "clean": "rescript clean"
+  },
+  "dependencies": {
+    "rescript-bun": "^2.1.0"
+  },
+  "devDependencies": {
+    "rescript": "^12.2.0"
+  }
+}
